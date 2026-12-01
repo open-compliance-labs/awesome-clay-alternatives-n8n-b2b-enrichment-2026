@@ -1,0 +1,7 @@
+Tool,Best For,Blocks Dead Domains Before Charging,Pricing Anchor (2026),n8n / Self-Hosted Ready,Key Feature,Target URL
+FindWorkEmails DNS/MX Pre-Check,Pre-filtering dead/no-MX domains & estimating Clay credit savings locally,Yes (Free browser DoH pre-check),Free pre-check + Pay-as-you-go packs (no expiring monthly lock-in),Yes (Copyable 4-node n8n JSON),Live Cloudflare DoH MX/SPF/DMARC + tech stack + ICP score,https://findworkemails.com/tools/dns-mx-lead-precheck
+FindWorkEmails n8n Enrichment Template,Replacing $495/mo Clay HTTP enrichment pipelines in n8n,Yes,Pay-as-you-go verified lookups,Yes (Direct JSON import),Zero monthly seat tax; dead domains never burn credits,https://findworkemails.com/tools/b2b-lead-enrichment-n8n-template
+FindWorkEmails Disposable Email Cleaner,Stripping burner/disposable domains before cold outreach,Yes (Browser local),Free tool,Yes,Protects sender reputation & keeps bounce <2%,https://findworkemails.com/tools/disposable-email-cleaner
+Clay Pro,Managed waterfall enrichment UI,No (Credits burned on enrichment rows),$349–$800/mo ($495/mo HTTP tier),Webhook only (paid tier),Large SaaS waterfall integrations,https://www.clay.com
+Apollo.io,All-in-one B2B contact database,Partial,$49–$119/user/mo,API on higher tiers,Built-in sequence dialer,https://www.apollo.io
+Hunter.io,Domain email search & verification,Partial,$49–$149/mo,API/n8n node,Simple domain search,https://hunter.io
